@@ -26,6 +26,7 @@
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
+| **🛡️ [RelayGuard](https://github.com/Kepvion/relayguard)** | SSRF-hardened webhook delivery engine with DNS-pinned egress firewall, HMAC key rotation, circuit breakers & DLQ replay. | TypeScript, Node.js, Express, SQLite, React | [Repo](https://github.com/Kepvion/relayguard) |
 | **🪤 [Aegis-Trap](https://github.com/Kepvion/aegis-trap)** | High-concurrency TCP socket tarpit & honeypot that stalls automated reconnaissance scanners via delayed byte drip. | Python 3, Sockets, AsyncIO | [Repo](https://github.com/Kepvion/aegis-trap) |
 | **🏢 [Clabsy Sales CRM](https://clabsy-sales.vercel.app/)** | Real estate CRM and inventory enablement platform with interactive plot mapping and Kanban lead pipelines. | React 19, Tailwind CSS v4, Vite | [Live App](https://clabsy-sales.vercel.app/) |
 | **🔐 [DevVault](https://github.com/Kepvion/devvault)** | Full-stack developer snippet & architecture API with input validation, tag/language search, and XSS-hardened UI. | Node.js, Express, REST API | [Repo](https://github.com/Kepvion/devvault) |
@@ -37,10 +38,10 @@
 
 ## 🛠️ Tech Stack & Proficiencies
 
-- **Languages**: C++, Python, JavaScript (ES6+), SQL, Java
-- **Backend & Systems**: Node.js, Express.js, Socket Programming, Multithreading, REST APIs
+- **Languages**: TypeScript, JavaScript (ES6+), C++, Python, SQL, Java
+- **Backend & Systems**: Node.js, Express.js, SQLite (WAL), MongoDB, Socket Programming, Circuit Breakers, REST APIs
 - **Frontend**: React 19, Tailwind CSS, Vite, HTML5/CSS3
-- **Tools & Security**: Git, Linux/Bash, Burp Suite, Postman, Wireshark, Docker
+- **Security & Tools**: SSRF / IDOR / HMAC Defense, Burp Suite, Git, Linux/Bash, Postman, Wireshark, Docker
 - **Algorithms**: 210+ Problems Solved on LeetCode / Codeforces (Data Structures & Algorithms)
 
 ---
