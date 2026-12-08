@@ -27,12 +27,10 @@
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
 | **🛡️ [RelayGuard](https://github.com/Kepvion/relayguard)** | SSRF-hardened webhook delivery engine with DNS-pinned egress firewall, HMAC key rotation, circuit breakers & DLQ replay. | TypeScript, Node.js, Express, SQLite, React | [Repo](https://github.com/Kepvion/relayguard) |
-| **🪤 [Aegis-Trap](https://github.com/Kepvion/aegis-trap)** | High-concurrency TCP socket tarpit & honeypot that stalls automated reconnaissance scanners via delayed byte drip. | Python 3, Sockets, AsyncIO | [Repo](https://github.com/Kepvion/aegis-trap) |
 | **🏢 [Clabsy Sales CRM](https://clabsy-sales.vercel.app/)** | Real estate CRM and inventory enablement platform with interactive plot mapping and Kanban lead pipelines. | React 19, Tailwind CSS v4, Vite | [Live App](https://clabsy-sales.vercel.app/) |
+| **🪤 [Aegis-Trap](https://github.com/Kepvion/aegis-trap)** | High-concurrency TCP socket tarpit & honeypot that stalls automated reconnaissance scanners via delayed byte drip. | Python 3, Sockets, AsyncIO | [Repo](https://github.com/Kepvion/aegis-trap) |
+| **⚡ [QuickBiz Web Suite](https://kepvion.github.io/quickbiz-web-suite/)** | Offline-ready PWA showcase of mobile-first WhatsApp commerce templates for local businesses. | HTML5, Tailwind CSS, Service Worker | [Live Demo](https://kepvion.github.io/quickbiz-web-suite/) |
 | **🔐 [DevVault](https://github.com/Kepvion/devvault)** | Full-stack developer snippet & architecture API with input validation, tag/language search, and XSS-hardened UI. | Node.js, Express, REST API | [Repo](https://github.com/Kepvion/devvault) |
-| **📋 [AgileFlow](https://github.com/Kepvion/agileflow)** | Drag-and-drop Kanban & sprint management board with search, priority filtering, and resilient local persistence. | JavaScript, Tailwind CSS | [Repo](https://github.com/Kepvion/agileflow) |
-| **📝 [InsightDocs](https://github.com/Kepvion/insightdocs)** | Split-pane Markdown workspace with DOMPurify XSS sanitization, debounced autosave, and `.md` export. | JavaScript, Marked.js, DOMPurify | [Repo](https://github.com/Kepvion/insightdocs) |
-| **⚡ [QuickBiz Web Suite](https://github.com/Kepvion/quickbiz-web-suite)** | Offline-ready PWA showcase of mobile-first WhatsApp commerce templates for local businesses. | HTML5, Tailwind CSS, Service Worker | [Repo](https://github.com/Kepvion/quickbiz-web-suite) |
 
 ---
 
@@ -43,9 +41,3 @@
 - **Frontend**: React 19, Tailwind CSS, Vite, HTML5/CSS3
 - **Security & Tools**: SSRF / IDOR / HMAC Defense, Burp Suite, Git, Linux/Bash, Postman, Wireshark, Docker
 - **Algorithms**: 210+ Problems Solved on LeetCode / Codeforces (Data Structures & Algorithms)
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kepvion&show_icons=true&theme=tokyonight&hide_border=true" alt="Kepvion GitHub Stats" />
-</p>
